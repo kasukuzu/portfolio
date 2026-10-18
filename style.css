@@ -91,6 +91,24 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .card-tag { margin: 0 0 8px; font-size: 11px; font-weight: 700; color: var(--accent-strong); }
 .work-info h3 { margin: 0; font-size: 23px; line-height: 1.45; }
 .work-info > p:last-child { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+.bot-feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 32px; padding-top: 36px; border-top: 1px solid var(--line); }
+.bot-visual { min-width: 0; margin: 0; }
+.bot-preview { aspect-ratio: 1292 / 748; background: #313238; }
+.bot-preview img { object-fit: contain; }
+.bot-preview:hover img { transform: none; }
+.bot-visual figcaption { margin-top: 12px; font-size: 11px; color: var(--muted); }
+.bot-content { min-width: 0; }
+.bot-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 12px; }
+.bot-meta .card-tag { margin: 0; }
+.work-status { padding: 2px 10px; border: 1px solid var(--line); border-radius: 20px; color: var(--muted); font-size: 11px; font-weight: 600; }
+.bot-content h3 { margin: 0; font-size: 25px; line-height: 1.5; }
+.bot-summary { margin: 16px 0; color: var(--muted); font-size: 14px; }
+.bot-features { margin: 0; padding-left: 1.3em; font-size: 13px; }
+.bot-features li + li { margin-top: 4px; }
+.bot-history { margin-top: 22px; }
+.bot-history h4 { margin: 0 0 8px; font-size: 13px; }
+.bot-history p { margin: 0; font-size: 13px; color: var(--muted); }
+.bot-operation { margin: 20px 0 12px; font-size: 12px; color: var(--muted); }
 .more-works { text-align: right; margin: 36px 0 0; }
 .text-link { display: inline-flex; align-items: center; gap: 25px; font-weight: 700; font-size: 13px; border-bottom: 1px solid var(--text); padding-bottom: 6px; }
 .about-section { background: var(--sage); border-radius: 0 80px 0 0; }
@@ -184,6 +202,8 @@ a.card-button:hover { background: #fad5c8; }
   .selected-grid { gap: 32px 20px; }
   .work-info h3 { font-size: 18px; }
   .work-info > p:last-child { font-size: 12px; }
+  .bot-feature { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; }
+  .bot-content h3 { font-size: 23px; }
   .image-arrow { width: 32px; height: 32px; font-size: 20px; right: 10px; bottom: 10px; }
   .about-layout { grid-template-columns: 1fr; gap: 32px; }
   .about-layout h2 { font-size: 30px; }
