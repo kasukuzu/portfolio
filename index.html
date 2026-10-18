@@ -3,123 +3,134 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="KasukuzuのWebアプリやゲーム作品をカテゴリごとにまとめる個人ポートフォリオサイト"
-    />
+    <meta name="description" content="制作したWebアプリやゲームをまとめたポートフォリオです。" />
+    <meta name="theme-color" content="#fbfaf7" />
     <title>Kasukuzu Portfolio</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <div class="container header-inner">
-          <a class="site-logo" href="./">Kasukuzu Portfolio</a>
-          <nav class="site-nav" aria-label="グローバルナビゲーション">
-            <a href="#home">Home</a>
-            <a href="#works">Works</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-          </nav>
+  <body class="home-page">
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-logo" href="./"><span class="brand-mark" aria-hidden="true"><img src="assets/brand-k.svg" alt="" width="40" height="40" /></span>Kasukuzu Portfolio</a>
+        <nav class="site-nav" aria-label="グローバルナビゲーション">
+          <a href="#home">Home</a>
+          <a href="#works">Works</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero-section" id="home" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true">
+          <div class="floating-shot shot-travel"><img src="assets/japan-roulette.jpg" width="1280" height="720" alt="" fetchpriority="high" /></div>
+          <div class="floating-shot shot-game"><img src="assets/quick-fire-arena.jpg" width="1280" height="720" alt="" /></div>
+          <div class="floating-shot shot-battle"><img src="assets/exam-battle.jpg" width="1280" height="720" alt="" /></div>
         </div>
-      </header>
+        <div class="container hero-copy">
+          <h1 id="hero-title"><span>Kasukuzu</span><span class="title-outline">Portfolio<span class="title-period">.</span></span></h1>
+          <p class="hero-description">制作したWebアプリやゲームをまとめたポートフォリオです。</p>
+          <a class="primary-button" href="#works">作品を見にいく <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="container hero-bottom"><span>WEB APPS / GAMES / RESEARCH</span><a href="#works">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
+      </section>
 
-      <main>
-        <section class="hero-section" id="home">
-          <div class="container hero-grid">
-            <div class="hero-copy">
-              <p class="section-kicker">Creative Portfolio</p>
-              <h1>Kasukuzu Portfolio</h1>
-              <p class="hero-description">
-                制作したWebアプリやゲーム、ツールをカテゴリごとに見やすく整理してまとめるポートフォリオサイトです。
-              </p>
-              <div class="hero-actions">
-                <a class="primary-button" href="#works">カテゴリを見る</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="content-section category-section" id="works">
-          <div class="container">
-            <div class="section-heading">
-              <p class="section-kicker">Categories</p>
-              <h2>カテゴリから探す</h2>
-              <p>
-                制作物を「Webアプリ」と「ゲーム」に分けて整理しました。興味のあるカテゴリから一覧ページへ進めます。
-              </p>
-            </div>
-
-            <div class="category-grid">
-              <a class="category-card" href="web-apps/">
-                <span class="category-icon" aria-hidden="true">💻</span>
-                <strong class="category-title">Webアプリ</strong>
-                <p>制作したWebアプリや便利ツールをまとめて見ることができます。</p>
-                <span class="category-cta">一覧ページへ</span>
-              </a>
-
-              <a class="category-card" href="games/">
-                <span class="category-icon" aria-hidden="true">🎮</span>
-                <strong class="category-title">ゲーム</strong>
-                <p>Unityなどで制作したゲーム作品を、今後追加しながらまとめていきます。</p>
-                <span class="category-cta">一覧ページへ</span>
-              </a>
-            </div>
-
-            <div class="category-note">
-              <p>
-                現在はWebアプリを3件、ゲームを1件掲載しています。
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section class="content-section alt-section" id="about">
-          <div class="container">
-            <div class="section-heading">
-              <p class="section-kicker">About</p>
-              <h2>このサイトについて</h2>
-            </div>
-            <div class="about-panel">
-              <p>
-                このポートフォリオサイトでは、Webアプリ制作を中心に、ゲーム制作や研究活動などの制作物も今後まとめて掲載していく予定です。
-              </p>
-              <p>
-                それぞれの分野で取り組んできた内容を、見やすく整理しながら少しずつ追加し、活動の全体像が伝わるサイトにしていきます。
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section class="content-section" id="contact">
-          <div class="container">
-            <div class="section-heading">
-              <p class="section-kicker">Contact</p>
-              <h2>お問い合わせ</h2>
-            </div>
-            <div class="contact-panel">
-              <div class="contact-list">
-                <div class="contact-item">
-                  <span class="contact-label">学校用</span>
-                  <a href="mailto:cike26025@g.nihon-u.ac.jp">
-                    cike26025@g.nihon-u.ac.jp
-                  </a>
-                </div>
-                <div class="contact-item">
-                  <span class="contact-label">個人用</span>
-                  <a href="mailto:chabliskk@gmail.com">chabliskk@gmail.com</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
+      <section class="category-section content-section" id="works" aria-labelledby="categories-title">
         <div class="container">
-          <p>&copy; 2026 Kasukuzu Portfolio</p>
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">01 / Categories</p>
+            <h2 class="visually-hidden" id="categories-title">カテゴリ</h2>
+          </div>
+          <div class="category-grid">
+            <a class="category-card category-web" href="web-apps/" data-reveal>
+              <span class="category-number">01 / WEB APPS</span>
+              <span class="category-picture"><img src="assets/japan-roulette.jpg" alt="日本ルーレットの画面" width="1280" height="720" loading="lazy" /></span>
+              <strong class="category-title">Webアプリ</strong>
+              <span class="category-cta">一覧を見る <span aria-hidden="true">↗</span></span>
+            </a>
+            <a class="category-card category-games" href="games/" data-reveal>
+              <span class="category-number">02 / GAMES</span>
+              <span class="category-picture"><img src="assets/quick-fire-arena.jpg" alt="Quick Fire Arenaのタイトル画面" width="1280" height="720" loading="lazy" /></span>
+              <strong class="category-title">ゲーム</strong>
+              <span class="category-cta">一覧を見る <span aria-hidden="true">↗</span></span>
+            </a>
+          </div>
         </div>
-      </footer>
-    </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>WEB APPS / GAMES / TOOLS / RESEARCH / WEB APPS / GAMES / TOOLS / RESEARCH / WEB APPS / GAMES / TOOLS / RESEARCH / </span><span>WEB APPS / GAMES / TOOLS / RESEARCH / WEB APPS / GAMES / TOOLS / RESEARCH / WEB APPS / GAMES / TOOLS / RESEARCH / </span></div></div>
+
+      <section class="content-section selected-section" aria-labelledby="selected-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">02 / Works</p><h2 id="selected-title">制作物</h2>
+          </div>
+          <div class="selected-grid">
+            <article class="featured-work" data-reveal data-tilt>
+              <a class="work-image" href="https://kasukuzu.github.io/randtravelapp/" target="_blank" rel="noopener noreferrer" aria-label="日本ルーレットを開く（新しいタブ）">
+                <img src="assets/japan-roulette.jpg" alt="日本ルーレットの都道府県選択画面" width="1280" height="720" loading="lazy" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="work-info"><p class="card-tag">01 / Web App · Travel</p><h3>日本ルーレット</h3><p>日本の都道府県から旅行先をランダムに決めるアプリです。</p></div>
+            </article>
+            <article class="featured-work" data-reveal data-tilt>
+              <a class="work-image" href="https://quick-fire-arena-client.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Quick Fire Arenaを開く（新しいタブ）">
+                <img src="assets/quick-fire-arena.jpg" alt="Quick Fire ArenaのPC・VRモード選択画面" width="1280" height="720" loading="lazy" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="work-info"><p class="card-tag">02 / Game · FPS / VR</p><h3>Quick Fire Arena</h3><p>ブラウザで遊べるリアルタイム対戦FPSゲームです。VRにも対応しています。</p></div>
+            </article>
+            <article class="featured-work" data-reveal data-tilt>
+              <a class="work-image" href="https://ap-kakomonbattle.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="応用情報過去問バトルを開く（新しいタブ）">
+                <img src="assets/exam-battle.jpg" alt="応用情報過去問バトルの対戦選択画面" width="1280" height="720" loading="lazy" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="work-info"><p class="card-tag">03 / Web App · Learning</p><h3>応用情報過去問バトル</h3><p>応用情報技術者試験の過去問を使って学習・対戦できるアプリです。</p></div>
+            </article>
+            <article class="featured-work" data-reveal data-tilt>
+              <a class="work-image" href="https://kasukuzu.github.io/qr-code-generator/" target="_blank" rel="noopener noreferrer" aria-label="QRコード変換アプリを開く（新しいタブ）">
+                <img src="assets/qr-generator.jpg" alt="QRコード変換アプリの入力画面" width="1280" height="720" loading="lazy" />
+                <span class="image-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="work-info"><p class="card-tag">04 / Web App · Tool</p><h3>QRコード変換アプリ</h3><p>入力した文字列やURLをQRコードに変換できるアプリです。</p></div>
+            </article>
+          </div>
+          <p class="more-works" data-reveal><a class="text-link" href="games/">itch.ioの公開作品も見る <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </section>
+
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <div class="container about-layout">
+          <div data-reveal><p class="section-kicker">03 / About</p><h2 id="about-title">制作について</h2></div>
+          <div class="about-copy" data-reveal>
+            <p class="about-name">Kasukuzu</p>
+            <p>自分の体験や周りの人の意見をもとに、「こんなものがあったら面白い」と思ったWebアプリやゲームを制作しています。</p>
+            <p>このサイトでは、制作したWebアプリやゲーム、研究活動をまとめています。</p>
+            <ul class="interest-list" aria-label="活動分野"><li>Web Development</li><li>Game Development</li><li>Research</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container" data-reveal>
+          <p class="section-kicker">04 / Contact</p>
+          <h2 id="contact-title">お問い合わせ</h2>
+          <p class="contact-intro">お問い合わせは、こちらのメールアドレスへ。</p>
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:cike26025@g.nihon-u.ac.jp"><span class="contact-label">学校用 <small>School</small></span><span class="contact-email">cike26025@g.nihon-u.ac.jp</span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+            <a class="contact-item" href="mailto:chabliskk@gmail.com"><span class="contact-label">個人用 <small>Personal</small></span><span class="contact-email">chabliskk@gmail.com</span><span class="contact-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="site-logo" href="#home">Kasukuzu Portfolio<span aria-hidden="true">↗</span></a>
+        <p>&copy; 2026 Kasukuzu Portfolio</p><a class="back-to-top" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
   </body>
 </html>

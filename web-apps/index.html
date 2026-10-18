@@ -9,12 +9,14 @@
     />
     <title>Webアプリ | Kasukuzu Portfolio</title>
     <link rel="stylesheet" href="../style.css" />
+    <script src="../script.js" defer></script>
   </head>
   <body class="subpage">
+    <a class="skip-link" href="#main">本文へ移動</a>
     <div class="page-shell">
       <header class="site-header">
         <div class="container header-inner">
-          <a class="site-logo" href="../">Kasukuzu Portfolio</a>
+          <a class="site-logo" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/brand-k.svg" alt="" width="40" height="40" /></span>Kasukuzu Portfolio</a>
           <nav class="site-nav" aria-label="グローバルナビゲーション">
             <a href="../">Home</a>
             <a href="./" aria-current="page">Web Apps</a>
@@ -24,7 +26,7 @@
         </div>
       </header>
 
-      <main>
+      <main id="main">
         <section class="page-hero-section">
           <div class="container page-hero-header">
             <a class="back-link" href="../">← トップページに戻る</a>
@@ -41,13 +43,13 @@
         <section class="content-section page-content-section">
           <div class="container">
             <div class="works-grid">
-              <article class="work-card">
-                <div class="card-accent"></div>
+              <article class="work-card" data-reveal>
+                <img class="work-thumbnail" src="../assets/japan-roulette.jpg" alt="日本ルーレットの都道府県選択画面" width="1280" height="720" />
                 <div class="card-content">
                   <p class="card-tag">Web App</p>
                   <h3>日本ルーレット</h3>
                   <p>
-                    日本の都道府県から旅行先をランダムに決めるWebアプリです。
+                    日本の都道府県から旅行先をランダムに決めるアプリです。
                   </p>
                 </div>
                 <a
@@ -60,13 +62,13 @@
                 </a>
               </article>
 
-              <article class="work-card">
-                <div class="card-accent"></div>
+              <article class="work-card" data-reveal>
+                <img class="work-thumbnail" src="../assets/exam-battle.jpg" alt="応用情報過去問バトルの対戦選択画面" width="1280" height="720" />
                 <div class="card-content">
                   <p class="card-tag">Web App</p>
                   <h3>応用情報過去問バトル</h3>
                   <p>
-                    応用情報技術者試験の過去問を使って学習できるWebアプリです。
+                    応用情報技術者試験の過去問を使って学習・対戦できるアプリです。
                   </p>
                 </div>
                 <a
@@ -79,13 +81,13 @@
                 </a>
               </article>
 
-              <article class="work-card">
-                <div class="card-accent"></div>
+              <article class="work-card" data-reveal>
+                <img class="work-thumbnail" src="../assets/qr-generator.jpg" alt="QRコード変換アプリの入力画面" width="1280" height="720" />
                 <div class="card-content">
                   <p class="card-tag">Web App</p>
                   <h3>QRコード変換アプリ</h3>
                   <p>
-                    入力した文字列やURLをQRコードに変換できるWebアプリです。
+                    入力した文字列やURLをQRコードに変換できるアプリです。
                   </p>
                 </div>
                 <a
