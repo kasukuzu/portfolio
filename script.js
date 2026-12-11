@@ -49,6 +49,55 @@
     image?.addEventListener('pointercancel', () => resetTilt(element));
   });
 
+  const heroTitle = document.querySelector('.hero-copy h1');
+  if (heroTitle && !reducedMotion.matches) {
+    heroTitle.setAttribute('aria-label', [...heroTitle.children].map((line) => line.textContent.trim()).join(' '));
+    let charIndex = 0;
+    const walker = document.createTreeWalker(heroTitle, NodeFilter.SHOW_TEXT);
+    const textNodes = [];
+    while (walker.nextNode()) textNodes.push(walker.currentNode);
+    textNodes.forEach((node) => {
+      const fragment = document.createDocumentFragment();
+      [...node.textContent].forEach((char) => {
+        const span = document.createElement('span');
+        span.className = 'title-char';
+        span.setAttribute('aria-hidden', 'true');
+        span.style.setProperty('--i', String(charIndex++));
+        span.textContent = char;
+        fragment.append(span);
+      });
+      node.replaceWith(fragment);
+    });
+    heroTitle.querySelectorAll('.title-char').forEach((char) => {
+      char.addEventListener('animationend', () => {
+        char.classList.remove('is-hopping');
+        char.classList.add('is-ready');
+      });
+      char.addEventListener('pointerenter', () => {
+        if (reducedMotion.matches || !char.classList.contains('is-ready') || char.classList.contains('is-hopping')) return;
+        char.style.setProperty('--rot', `${(Math.random() * 24 - 12).toFixed(1)}deg`);
+        char.classList.add('is-hopping');
+      });
+    });
+  }
+
+  document.querySelectorAll('.primary-button').forEach((button) => {
+    const reset = () => {
+      button.classList.remove('is-magnetic');
+      button.style.removeProperty('--mx');
+      button.style.removeProperty('--my');
+    };
+    button.addEventListener('pointermove', (event) => {
+      if (reducedMotion.matches || !finePointer.matches) return;
+      const rect = button.getBoundingClientRect();
+      button.classList.add('is-magnetic');
+      button.style.setProperty('--mx', `${((event.clientX - rect.left - rect.width / 2) * 0.3).toFixed(1)}px`);
+      button.style.setProperty('--my', `${((event.clientY - rect.top - rect.height / 2) * 0.4).toFixed(1)}px`);
+    });
+    button.addEventListener('pointerleave', reset);
+    button.addEventListener('pointercancel', reset);
+  });
+
   let scrollFrame = 0;
   function updateScroll() {
     const maxScroll = root.scrollHeight - window.innerHeight;
